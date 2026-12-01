@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Taskora</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="flex justify-center min-h-screen">
+
+        <div class="bg-[url('img2.png')] bg-cover bg-no-repeat bg-center w-full max-w-[430px] min-h-screen flex flex-col items-center">
+
+            <div class="content w-full px-7">
+
+                
+
+                <div class="heading text-center">
+
+                    <h1 class="font-bold text-4xl mt-10 text-[#4F2D13]">
+                        Daynest
+                    </h1>
+
+
+                </div>
+
+
+                
+
+                <div class="controls flex justify-between items-center mt-7">
+
+                   
+
+                    <div class="relative">
+
+                        <button id="filterButton"
+                            class="border border-[#4F2D13] px-5 py-2 mb-2 font-semibold rounded-md text-[#4F2D13] hover:bg-[#FCF3D9]">
+
+                            <span id="filterLabel">All Tasks</span> ↓
+
+                        </button>
+
+                        <div id="filterMenu" class="filter-menu hidden">
+
+                            <button data-filter="all">All Tasks</button>
+
+                            <button data-filter="pending">Pending</button>
+
+                            <button data-filter="completed">Completed</button>
+
+                        </div>
+
+                    </div>
+
+
+                    
+
+                    <button id="createButton"
+                        class="border border-[#4F2D13] px-5 py-2 mb-2 font-semibold rounded-md text-[#4F2D13] hover:bg-[#FCF3D9]">
+
+                        + Create
+
+                    </button>
+
+                </div>
+
+
+
+                
+
+                <div id="inputSection" class="input-section hidden mt-8 px-5 py-4">
+
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Todays Target..."
+                        class="w-full bg-white border border-[#4F2D13] mt-6 px-5 py-4 rounded-md outline-none placeholder:text-[#a68b70] w-[60]"
+                    >
+
+                    <button id="addButton"
+                        class="w-full bg-[#4F2D13] text-white py-3 rounded-md mt-3 hover:bg-[#70451f]">
+                        Add Task
+
+                    </button>
+
+                </div>
+
+
+               
+
+                <div id="taskList" class="mt-7">
+
+                </div>
+
+
+                
+
+                <p id="emptyMessage" class="text-center text-[#4F2D13] mt-10">
+
+                    
+
+                </p>
+
+
+            
+
+                <div class="stats flex justify-between flex-wrap gap-2 mt-10 pt-5 text-[#4F2D13] font-semibold text-sm">
+
+                    <p>Total: <span id="totalTasks">0</span></p>
+
+                    <p>Completed: <span id="completedTasks">0</span></p>
+
+                    <p>Pending: <span id="pendingTasks">0</span></p>
+
+                </div>
+
+
+               
+
+                <button id="clearAll"
+                    class="w-full mt-6 border border-[#a34227] text-[#a34227] py-2 rounded-md hover:bg-[#fee2e2]">
+
+                    Clear All Tasks
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
